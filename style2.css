@@ -1,0 +1,23 @@
+@import url('https://fonts.cdnfonts.com/css/poppins');
+
+body{
+    background-color: #FF9DD3;
+    font-family: 'poppins', sans-serif;
+    color: white;
+}
+
+h1{
+    font-size: 64px;
+    margin-left: 5%;
+}
+
+p{
+    font-size: 25px;
+    margin-left: 5%;
+}
+
+.mulherfofa{
+    position: absolute;
+    margin-left: 65%;
+    top: 43%;
+}
